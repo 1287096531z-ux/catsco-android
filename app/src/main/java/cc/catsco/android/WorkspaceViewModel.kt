@@ -166,6 +166,7 @@ class WorkspaceViewModel internal constructor(application: Application, private 
     private val storage = AccountStorage(application)
     private val preferences = application.getSharedPreferences("appearance", 0)
     private val attachmentFiles = AttachmentFiles(java.io.File(application.cacheDir, "shared-attachments"), live.client)
+    internal val phoneTransport: okhttp3.WebSocket.Factory get() = live.client
     val accountImages = coil.ImageLoader.Builder(application)
         .okHttpClient(live.client)
         .components { add(coil.decode.SvgDecoder.Factory()) }

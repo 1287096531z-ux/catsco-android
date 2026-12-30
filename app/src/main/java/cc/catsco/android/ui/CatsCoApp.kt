@@ -828,7 +828,7 @@ internal fun workspaceBackdropBlur(drawer: DrawerState, drawerWidth: Int, agentB
                                 }
                                 "打开 WebApp" -> state.session?.server?.value?.let(model::openUrl)
                                 "appearance" -> model.navigate("appearance")
-                                else -> model.navigate(mapOf("个人资料" to "profile", "套餐与权益" to "commercial", "消息通知" to "notifications", "实时活动与组件" to "surfaces", "我的电脑" to "devices", "云托管" to "cloud-workers", "联系人与群组" to "contacts", "离线与分享草稿" to "offline", "定制 Agent" to "service-agents", "员工管理" to "agents", "模型用量" to "usage", "模型访问凭证" to "relay-key", "服务器" to "server", "反馈" to "feedback")[entry] ?: "settings")
+                                else -> model.navigate(mapOf("个人资料" to "profile", "套餐与权益" to "commercial", "消息通知" to "notifications", "实时活动与组件" to "surfaces", "设备管理" to "devices", "云托管" to "cloud-workers", "联系人与群组" to "contacts", "离线与分享草稿" to "offline", "定制 Agent" to "service-agents", "员工管理" to "agents", "模型用量" to "usage", "模型访问凭证" to "relay-key", "服务器" to "server", "反馈" to "feedback")[entry] ?: "settings")
                             }
                         }
                         else -> if (isConversation) {

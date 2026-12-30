@@ -444,7 +444,7 @@ fun CatsCoHeaderActionMenu(
                         }
                     }
                     listOf(
-                        Triple("我的电脑", R.drawable.e_computer, onComputer),
+                        Triple("设备管理", R.drawable.e_computer, onComputer),
                         Triple("新建任务", R.drawable.e_new_task, onNewTask),
                         Triple("文件与应用", R.drawable.e_cloud, onCloudFiles),
                         Triple("刷新", R.drawable.e_refresh, onRefresh),
